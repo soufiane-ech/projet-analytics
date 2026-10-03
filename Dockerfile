@@ -17,7 +17,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Copier le code et les modèles
 COPY streamlit_app.py .
-COPY modelss ./models
+COPY models ./models
 
 # (optionnel) si tu veux embarquer un exemple de data
 # COPY data_ana.csv .

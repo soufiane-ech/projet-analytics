@@ -171,7 +171,7 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-MODEL_DIR = "modelss"
+MODEL_DIR = "models"
 
 # =============================
 # SIDEBAR - UPLOAD & CONTROLS
